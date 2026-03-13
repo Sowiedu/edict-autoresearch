@@ -1,0 +1,10 @@
+{
+  "id": "composition",
+  "description": "Write an Edict program that combines records, enums, and contracts. Define a record 'Range' with Int fields 'low' and 'high'. Define an enum 'Bucket' with variants 'Below', 'Within', and 'Above' (no payloads). Write a pure function 'classify' that takes an Int value and a Range, uses if/else to return an enum_constructor for Below (if value < low), Above (if value > high), or Within otherwise. Add a precondition requiring low <= high. Write a 'main' function with 'io' effect that creates a Range(low=10, high=20), calls classify(15, range), uses a match expression to convert the Bucket to an Int (Below→-1, Within→0, Above→1), prints the result, and returns 0.",
+  "expectedOutput": "0",
+  "constraints": {
+    "maxRoundTrips": 7,
+    "tokenBudget": 45000
+  },
+  "difficulty": 5
+}

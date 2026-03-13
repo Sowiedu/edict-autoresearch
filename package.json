@@ -1,0 +1,18 @@
+{
+  "name": "edict-autoresearch",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "bench": "tsx src/harness.ts",
+    "bench:dry": "tsx src/harness.ts --dry-run",
+    "bench:one": "tsx src/harness.ts --challenge"
+  },
+  "dependencies": {
+    "edict-lang": "latest",
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.5.0"
+  }
+}

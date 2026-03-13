@@ -1,0 +1,10 @@
+{
+  "id": "factorial",
+  "description": "Write an Edict program with a pure recursive function 'factorial' that computes n! (factorial(0)=1, factorial(n)=n*factorial(n-1)). Add a precondition contract requiring n >= 0. Then write a 'main' function with 'io' effect that calls factorial(7) and prints the result. The main function should return 0.",
+  "expectedOutput": "5040",
+  "constraints": {
+    "maxRoundTrips": 5,
+    "tokenBudget": 30000
+  },
+  "difficulty": 3
+}

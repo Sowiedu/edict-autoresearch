@@ -1,0 +1,10 @@
+{
+  "id": "sum-array",
+  "description": "Write an Edict program with a pure function 'sumArray' that takes an Array<Int> and returns the sum of all elements using a loop with array_length and array_get builtins. Then write a 'main' function with 'io' effect that creates an array [1, 2, 3, 4, 5] using array_of, calls sumArray on it, and prints the result. The main function should return 0.",
+  "expectedOutput": "15",
+  "constraints": {
+    "maxRoundTrips": 5,
+    "tokenBudget": 30000
+  },
+  "difficulty": 2
+}

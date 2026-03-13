@@ -1,0 +1,10 @@
+{
+  "id": "multi-function",
+  "description": "Write an Edict program with three pure functions that call each other: 'isEven' takes an Int and returns a Bool (true if n == 0, otherwise calls isOdd(n-1)), 'isOdd' takes an Int and returns a Bool (false if n == 0, otherwise calls isEven(n-1)), and 'classify' takes an Int and returns an Int (1 if isEven(n) is true, 0 otherwise). Write a 'main' function with 'io' effect that calls classify(4), prints the result, and returns 0.",
+  "expectedOutput": "1",
+  "constraints": {
+    "maxRoundTrips": 5,
+    "tokenBudget": 30000
+  },
+  "difficulty": 2
+}

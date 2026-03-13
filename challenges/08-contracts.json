@@ -1,0 +1,10 @@
+{
+  "id": "contracts",
+  "description": "Write an Edict program with a pure function 'clamp' that takes three Int parameters: value, minVal, maxVal. It returns minVal if value < minVal, maxVal if value > maxVal, otherwise value. Add a precondition contract requiring minVal <= maxVal. Add a postcondition contract requiring result >= minVal and result <= maxVal. Write a 'main' function with 'io' effect that calls clamp(15, 0, 10) and prints the result. The main function should return 0.",
+  "expectedOutput": "10",
+  "constraints": {
+    "maxRoundTrips": 5,
+    "tokenBudget": 35000
+  },
+  "difficulty": 4
+}

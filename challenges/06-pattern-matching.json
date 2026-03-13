@@ -1,0 +1,10 @@
+{
+  "id": "pattern-matching",
+  "description": "Write an Edict program that defines an enum 'Shape' with three variants: 'Circle' (carrying an Int radius), 'Square' (carrying an Int side), and 'Triangle' (carrying an Int base and an Int height). Write a pure function 'area' that takes a Shape and uses pattern matching (match expression) to compute the area: Circle → radius * radius * 3, Square → side * side, Triangle → base * height / 2. Write a 'main' function with 'io' effect that creates a Square with side 5, calls area, and prints the result. The main function should return 0.",
+  "expectedOutput": "25",
+  "constraints": {
+    "maxRoundTrips": 5,
+    "tokenBudget": 35000
+  },
+  "difficulty": 3
+}

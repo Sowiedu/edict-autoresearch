@@ -1,0 +1,10 @@
+{
+  "id": "effects",
+  "description": "Write an Edict program that demonstrates proper effect separation. Write a pure function 'double' that takes an Int and returns it multiplied by 2. Write a function 'printDouble' with 'io' effect that takes an Int, calls double on it, and prints the result. Write a 'main' function with 'io' effect that calls printDouble(21) and returns 0. The key constraint: 'double' must be pure (no io effect), and 'printDouble' must have io because it calls print.",
+  "expectedOutput": "42",
+  "constraints": {
+    "maxRoundTrips": 5,
+    "tokenBudget": 25000
+  },
+  "difficulty": 3
+}

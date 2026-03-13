@@ -1,0 +1,10 @@
+{
+  "id": "records",
+  "description": "Write an Edict program that defines a record type 'Point' with two Int fields: 'x' and 'y'. Write a pure function 'manhattan' that takes a Point and returns the sum of the absolute values of x and y (use if/else to compute absolute value since there's no abs builtin). Write a 'main' function with 'io' effect that creates a Point with x=3 and y=-4, calls manhattan on it, and prints the result. The main function should return 0.",
+  "expectedOutput": "7",
+  "constraints": {
+    "maxRoundTrips": 5,
+    "tokenBudget": 30000
+  },
+  "difficulty": 3
+}

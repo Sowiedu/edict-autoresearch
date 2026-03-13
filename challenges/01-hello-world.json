@@ -1,0 +1,10 @@
+{
+  "id": "hello-world",
+  "description": "Write an Edict program with a single function called 'main' that prints 'Hello, World!' to stdout and returns 0. The function needs the 'io' effect since it calls print.",
+  "expectedOutput": "Hello, World!",
+  "constraints": {
+    "maxRoundTrips": 3,
+    "tokenBudget": 15000
+  },
+  "difficulty": 1
+}

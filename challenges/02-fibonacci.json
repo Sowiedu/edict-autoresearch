@@ -1,0 +1,10 @@
+{
+  "id": "fibonacci",
+  "description": "Write an Edict program with a pure recursive function 'fib' that computes the nth Fibonacci number (fib(0)=0, fib(1)=1, fib(n)=fib(n-1)+fib(n-2)), and a 'main' function with 'io' effect that calls fib(10) and prints the result. The main function should return 0.",
+  "expectedOutput": "55",
+  "constraints": {
+    "maxRoundTrips": 5,
+    "tokenBudget": 25000
+  },
+  "difficulty": 2
+}
